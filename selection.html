@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Selection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Event Selection</h1>
+    <p>Choose your competition</p>
+</header>
+
+<nav>
+    <a href="index.html">Event Details</a>
+    <a href="registration.html">Registration</a>
+    <a href="events.html">Events</a>
+    <a href="selection.html">Selection</a>
+</nav>
+
+<main class="container">
+
+    <h2>Select Event & Category</h2>
+
+    <form id="selectionForm">
+
+        <label>Select Event</label>
+
+        <select id="event" required>
+            <option value="">-- Select Event --</option>
+            <option>Singing</option>
+            <option>Dance</option>
+            <option>Painting</option>
+            <option>Drama</option>
+            <option>Photography</option>
+            <option>Quiz</option>
+        </select>
+
+        <label>Select Category</label>
+
+        <select id="category" required>
+            <option value="">-- Select Category --</option>
+            <option>Music</option>
+            <option>Performing Arts</option>
+            <option>Fine Arts</option>
+            <option>Theatre</option>
+            <option>Visual Arts</option>
+            <option>Knowledge</option>
+        </select>
+
+        <label>Participation Type</label>
+
+        <select id="type" required>
+            <option value="">-- Select Type --</option>
+            <option>Individual</option>
+            <option>Team</option>
+        </select>
+
+        <button type="submit">
+            Complete Registration
+        </button>
+
+    </form>
+
+</main>
+
+<footer>
+    <p>© 2026 Kalakrithi</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
